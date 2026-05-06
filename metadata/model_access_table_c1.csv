@@ -1,0 +1,5 @@
+model,provider,model_variant,version_note,interface_url,account_tier
+chatgpt,OpenAI,ChatGPT default model,GPT-4o; recorded snapshot label per session,chat.openai.com,ChatGPT Plus
+claude,Anthropic,Claude 4 Opus,default selection on web client,claude.ai,Claude Pro
+gemini,Google,Gemini 2.0 Pro,default web client selection,gemini.google.com,Google AI Premium
+deepseek,DeepSeek,DeepSeek-V3,chat default,chat.deepseek.com,Free tier

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# User-supplied data files (don't commit other people's audit data here)
+my_audit_*.csv
+my_codings_*.csv
+local_responses_*.csv
+
+# Notes
+NOTES.md
+TODO.md
+SCRATCH.md

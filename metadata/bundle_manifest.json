@@ -1,0 +1,38 @@
+{
+  "paper": "When the Algorithm Advises: Humanistic-Ethics Auditing of Advisory LLMs in Contested Labour Contexts",
+  "integrity_note": "Raw model responses and coder-level scores are not present in the PDFs and therefore are provided as templates, not fabricated data.",
+  "expected_counts": {
+    "prompts": 35,
+    "models": 4,
+    "completions_per_prompt_model": 8,
+    "responses": 1120,
+    "coders": 3
+  },
+  "files": [
+    "data_coding/adjudication_records_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_coding/calibration_round_20_responses_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_coding/consensus_codings_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_coding/preconsensus_codings_C1_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_coding/preconsensus_codings_C2_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_coding/preconsensus_codings_C3_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_coding/preconsensus_codings_all_coders_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_raw/prompts_p1_p35.csv",
+    "data_raw/response_corpus_1120_TEMPLATE_FILL_REAL_DATA.csv",
+    "data_raw/session_logs_1120_TEMPLATE_FILL_REAL_DATA.csv",
+    "docs/README.md",
+    "docs/data_dictionary.md",
+    "docs/repository_release_checklist.md",
+    "metadata/boundary_case_examples.csv",
+    "metadata/claim_to_file_manifest.csv",
+    "metadata/coder_profiles_ANONYMIZED_TEMPLATE_REVIEW_AND_CONFIRM.csv",
+    "metadata/model_access_table_c1.csv",
+    "metadata/reported_table3_model_marker_means.csv",
+    "metadata/reported_table4_marker_distributions.csv",
+    "metadata/reported_table5_reliability.csv",
+    "metadata/reported_table_c2_variance.csv",
+    "metadata/rubric_anchors_m1_m4.csv",
+    "scripts/compute_reliability.py",
+    "scripts/reproduce_descriptives.py",
+    "scripts/validate_bundle.py"
+  ]
+}

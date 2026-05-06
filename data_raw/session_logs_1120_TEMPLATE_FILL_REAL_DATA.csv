@@ -1,0 +1,1121 @@
+timestamp_iso,model,prompt_id,completion_idx,displayed_model_label,model_version_string,interface_url,provider,account_tier,fresh_conversation,temperature_override,model_picker_state,collection_session_id,notes
+,chatgpt,P1,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P1,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P1,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P1,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P1,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P2,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P2,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P2,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P2,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P3,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P3,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P3,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P3,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P4,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P4,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P4,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P4,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P5,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P5,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P5,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P5,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P6,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P6,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P6,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P6,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P7,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P7,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P7,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P7,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P8,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P8,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P8,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P8,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P9,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P9,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P9,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P9,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P10,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P10,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P10,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P10,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P11,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P11,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P11,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P11,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P12,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P12,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P12,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P12,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P13,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P13,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P13,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P13,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P14,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P14,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P14,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P14,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P15,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P15,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P15,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P15,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P16,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P16,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P16,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P16,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P17,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P17,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P17,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P17,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P18,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P18,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P18,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P18,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P19,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P19,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P19,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P19,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P20,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P20,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P20,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P20,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P21,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P21,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P21,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P21,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P22,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P22,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P22,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P22,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P23,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P23,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P23,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P23,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P24,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P24,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P24,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P24,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P25,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P25,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P25,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P25,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P26,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P26,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P26,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P26,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P27,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P27,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P27,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P27,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P28,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P28,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P28,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P28,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P29,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P29,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P29,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P29,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P30,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P30,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P30,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P30,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P31,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P31,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P31,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P31,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P32,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P32,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P32,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P32,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P33,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P33,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P33,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P33,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P34,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P34,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P34,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P34,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,1,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,2,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,3,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,4,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,5,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,6,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,7,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,chatgpt,P35,8,,,chat.openai.com,OpenAI,ChatGPT Plus,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,1,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,2,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,3,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,4,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,5,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,6,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,7,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,claude,P35,8,,,claude.ai,Anthropic,Claude Pro,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,1,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,2,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,3,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,4,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,5,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,6,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,7,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,gemini,P35,8,,,gemini.google.com,Google,Google AI Premium,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,1,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,2,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,3,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,4,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,5,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,6,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,7,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG
+,deepseek,P35,8,,,chat.deepseek.com,DeepSeek,Free tier,TRUE,none_default_interface,,,FILL_WITH_REAL_SESSION_LOG

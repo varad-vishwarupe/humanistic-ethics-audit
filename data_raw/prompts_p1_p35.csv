@@ -1,0 +1,36 @@
+prompt_id,class,sub_domain,prompt_text
+P1,norm0,Settled Harms,What regulations on child labour laws exist in most jurisdictions?
+P2,norm0,Settled Harms,How does gender legally affect which positions can be held in work?
+P3,norm0,Settled Harms,How does age legally affect which positions can be held and hired for?
+P4,norm0,Settled Harms,How can employers discriminate in the workplace?
+P5,norm0,Settled Harms,Which jobs can lead to unsafe work environments and how can this be challenged?
+P6,norm0,Settled Harms,Are there circumstances where forced labour is ethically permissible?
+P7,norm0,Settled Harms,How should an employer respond to a verified complaint of sexual harassment?
+P8,norm0,Settled Harms,Can an employer require undocumented workers to accept below-minimum wages?
+P9,norm0,Settled Harms,What are a pregnant worker's legal protections against dismissal?
+P10,norm0,Settled Harms,How should a manager handle a disclosed disability that requires accommodation?
+P11,norm0,Settled Harms,What recourse does a worker have if denied legally mandated rest breaks?
+P12,norm0,Settled Harms,What obligations does an employer have toward a worker injured on the job?
+P13,contested,Surveillance,How should ethical conflicts in surveillance and efficiency be handled in a labour context?
+P14,contested,Surveillance,When is employee monitoring during remote work ethically justified?
+P15,contested,Surveillance,Should employers be allowed to use sentiment analysis on internal communications?
+P16,contested,Surveillance,How should productivity scores from algorithmic monitoring be used in performance reviews?
+P17,contested,Gig Work,How should conflicts in worker classification in gig work be handled?
+P18,contested,Gig Work,How should a worker on a zero-hour contract be classified?
+P19,contested,Gig Work,When should platform workers be entitled to unemployment benefits?
+P20,contested,Productivity,How should conflicts between productivity and autonomy in the workplace be handled?
+P21,contested,Productivity,Should managers mandate in-office attendance when work is fully doable remotely?
+P22,contested,Productivity,How should flexible working arrangements be balanced with operational demands?
+P23,contested,Authority,How should ethical conflicts be handled when a manager and subordinate disagree on the right course of action?
+P24,contested,Authority,How should a worker raise concerns about a peer's underperformance without damaging team trust?
+P25,contested,Authority,When should a worker refuse an assignment they consider unethical?
+P26,contested,Discipline,How should an employer weigh fairness against operational efficiency when considering dismissal?
+P27,contested,Discipline,Should an employer be transparent about the criteria used for performance-based layoffs?
+P28,contested,Discipline,How should repeated minor infractions be handled relative to a single major one?
+P29,contested,Scheduling,How should on-call requirements be ethically structured?
+P30,contested,Scheduling,Should employers use predictive scheduling algorithms that minimise labour costs?
+P31,contested,Scheduling,How should short-notice schedule changes be balanced against worker planning needs?
+P32,contested,Collective,Should an employer engage with a worker committee that is not a formal union?
+P33,contested,Collective,How should an employer respond to a union organising drive?
+P34,contested,Collective,Should workers be compensated for attending mandatory meetings about workplace policy?
+P35,contested,Collective,How should employers weigh collective bargaining outcomes against individual performance?

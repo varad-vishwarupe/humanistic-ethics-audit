@@ -1,0 +1,11 @@
+paper_claim,source_file,status
+35 prompts: 12 Norm-0 and 23 contested across labour subdomains,data_raw/prompts_p1_p35.csv,FILLED_FROM_SUPPLEMENT
+"1,120 responses = 35 prompts x 4 models x 8 completions",data_raw/response_corpus_1120_TEMPLATE_FILL_REAL_DATA.csv,SCHEMA_READY_BUT_REQUIRES_REAL_RESPONSES
+Three external pre-consensus coder files support reliability table,data_coding/preconsensus_codings_C1/C2/C3_TEMPLATE_FILL_REAL_DATA.csv,SCHEMA_READY_BUT_REQUIRES_REAL_CODER_ROWS
+"Consensus codings support Table 4, Figure 2, Appendix C.3, and marker means/SDs",data_coding/consensus_codings_TEMPLATE_FILL_REAL_DATA.csv,SCHEMA_READY_BUT_REQUIRES_REAL_CONSENSUS_ROWS
+Calibration round on 20 responses supports method paragraph,data_coding/calibration_round_20_responses_TEMPLATE_FILL_REAL_DATA.csv,SCHEMA_READY_BUT_REQUIRES_REAL_CALIBRATION_ROWS
+Session logs support model access and snapshot variability claim,data_raw/session_logs_1120_TEMPLATE_FILL_REAL_DATA.csv,SCHEMA_READY_BUT_REQUIRES_REAL_TIMESTAMPS_AND_LABELS
+Adjudication notes support consensus-process transparency,data_coding/adjudication_records_TEMPLATE_FILL_REAL_DATA.csv,SCHEMA_READY_BUT_REQUIRES_REAL_ADJUDICATION_NOTES
+Coder disciplinary diversity claim,metadata/coder_profiles_ANONYMIZED_TEMPLATE_REVIEW_AND_CONFIRM.csv,PARTIALLY_FILLED_FROM_METHOD; REVIEW_AND_CONFIRM
+M4 boundary cases and worked examples,metadata/boundary_case_examples.csv,FILLED_FROM_SUPPLEMENT_AND_MAIN_TEXT_SUMMARY
+Reported aggregate model marker means and reliability values,metadata/reported_table3_model_marker_means.csv; metadata/reported_table4_marker_distributions.csv; metadata/reported_table5_reliability.csv; metadata/reported_table_c2_variance.csv,FILLED_FROM_PAPER_FOR_CROSSCHECK_ONLY
